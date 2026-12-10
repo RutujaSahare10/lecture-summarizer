@@ -34,17 +34,6 @@ Everything runs on your own laptop: no API keys, no cost, and your audio never l
    ```
    The first run downloads the Whisper model automatically (one time).
 
-## Put it on GitHub
-
-```bash
-git init
-git add .
-git commit -m "Lecture summarizer"
-git branch -M main
-git remote add origin https://github.com/<your-username>/lecture-summarizer.git
-git push -u origin main
-```
-
 ## How it works
 
 1. **Whisper** transcribes the audio on your CPU/GPU.
